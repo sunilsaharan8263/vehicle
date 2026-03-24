@@ -1,0 +1,32 @@
+{
+  "vehicles": [
+    {
+      "id": "1774354123909",
+      "vehicleNumber": "JK01",
+      "driverName": "ramesh",
+      "driverPhone": "9079946248"
+    }
+  ],
+  "trips": [
+    {
+      "id": "1774354398647",
+      "from": "rawatsar",
+      "to": "jaipur",
+      "rate": "100000",
+      "commission": "10000",
+      "date": "2026-03-24",
+      "details": "dddd",
+      "vehicleId": "1774354123909"
+    },
+    {
+      "id": "1774355321071",
+      "from": "rawatsar",
+      "to": "jai",
+      "rate": "10000",
+      "commission": "2000",
+      "date": "2026-03-24",
+      "details": "ssss",
+      "vehicleId": "1774354123909"
+    }
+  ]
+}
